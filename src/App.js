@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+/*import logo from './logo.svg';
 import './App.css';
 
 function App() {
@@ -19,6 +19,24 @@ function App() {
         </a>
       </header>
     </div>
+  );
+}
+
+export default App;
+*/
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import ShortenerPage from "./pages/ShortenerPage";
+import StatsPage from "./pages/StatsPage";
+
+function App() {
+  return (
+    <Router>
+      <Routes>
+        <Route path="/" element={<ShortenerPage />} />
+        <Route path="/stats" element={<StatsPage />} />
+        {/* We will implement shortcode routing later */}
+      </Routes>
+    </Router>
   );
 }
 
